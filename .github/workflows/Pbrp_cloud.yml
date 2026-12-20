@@ -20,22 +20,23 @@ on:
         description: Device tree branch
         required: true
         type: choice
-        default: PBRP
+        default: pbrp
         options:
           - master
           - main
+          - pbrp
           - PBRP
           - PBRP-TEST
       DEVICE_PATH:
         description: Device path in the source tree (device/<vendor>/<codename>)
         required: true
         type: string
-        default: device/xiaomi/beryl
+        default: device/infinix/X6711
       LUNCH_PRODUCT:
         description: Lunch product (pb_<codename>)
         required: true
         type: string
-        default: pb_beryl
+        default: pb_X6711
       BUILD_TYPE:
         description: Build variant
         required: true
