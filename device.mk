@@ -16,9 +16,6 @@ PRODUCT_USE_VIRTUAL_AB := true
 PRODUCT_VIRTUAL_AB_OTA := true
 PRODUCT_VIRTUAL_AB_COMPRESSION := true
 
-# Soong namespaces
-PRODUCT_SOONG_NAMESPACES += $(DEVICE_PATH)
-
 # A/B
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
@@ -39,9 +36,6 @@ PRODUCT_PACKAGES_DEBUG += \
 PRODUCT_PACKAGES += \
      bootctrl.mt6833 \
      bootctrl.mt6833.recovery
-
-PRODUCT_PACKAGES += \
-    fstab.mt6833.vendor_ramdisk
     
 PRODUCT_PACKAGES += \
     otapreopt_script \
