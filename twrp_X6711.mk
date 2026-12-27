@@ -20,7 +20,7 @@ $(call inherit-product, device/infinix/X6711/device.mk)
 $(call inherit-product-if-exists, vendor/pb/config/common.mk)
 
 PRODUCT_DEVICE := X6711
-PRODUCT_NAME := pb_X6711
+PRODUCT_NAME := twrp_X6711
 PRODUCT_BRAND := Infinix
 PRODUCT_MODEL := Infinix X6711
 PRODUCT_MANUFACTURER := infinix
