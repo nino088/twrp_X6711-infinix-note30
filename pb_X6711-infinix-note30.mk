@@ -13,14 +13,14 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 $(call inherit-product-if-exists, $(SRC_TARGET_DIR)/product/gsi_keys.mk)
 $(call inherit-product-if-exists, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
 
-# Inherit from X6711 device
-$(call inherit-product, device/infinix/X6711/device.mk)
+# Inherit from X6711-infinix-note30 device
+$(call inherit-product, device/infinix/X6711-infinix-note30/device.mk)
 
 # Inherit some common PBRP stuff.
 $(call inherit-product-if-exists, vendor/pb/config/common.mk)
 
 PRODUCT_DEVICE := X6711
-PRODUCT_NAME := twrp_X6711
+PRODUCT_NAME := pb_X6711-infinix-note30
 PRODUCT_BRAND := Infinix
 PRODUCT_MODEL := Infinix X6711
 PRODUCT_MANUFACTURER := infinix
