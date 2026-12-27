@@ -5,7 +5,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 #
-LOCAL_PATH := device/infinix/X6711
+LOCAL_PATH := device/infinix/X6711-infinix-note30
 
 # Configure Virtual A/B
 $(call inherit-product-if-exists, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
