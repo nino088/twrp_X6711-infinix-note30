@@ -19,10 +19,10 @@ $(call inherit-product, device/infinix/X6711-infinix-note30/device.mk)
 # Inherit some common PBRP stuff.
 $(call inherit-product-if-exists, vendor/pb/config/common.mk)
 
-PRODUCT_DEVICE := X6711
+PRODUCT_DEVICE := X6711-infinix-note30
 PRODUCT_NAME := pb_X6711-infinix-note30
 PRODUCT_BRAND := Infinix
-PRODUCT_MODEL := Infinix X6711
+PRODUCT_MODEL := Infinix X6711 note30
 PRODUCT_MANUFACTURER := infinix
 
 PRODUCT_GMS_CLIENTID_BASE := android-infinix
