@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_X6711.mk
+    $(LOCAL_DIR)/pb_X6711-infinix-note30.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_X6711-user \
-    twrp_X6711-userdebug \
-    twrp_X6711-eng
+    pb_X6711-infinix-note30-user \
+    pb_X6711-infinix-note30-userdebug \
+    pb_X6711-infinix-note30-eng
